@@ -11,28 +11,28 @@
   <text x="25" y="35" class="titulo">Linguagens mais usadas</text>
   <mask id="barra"><rect x="25" y="60" width="345" height="8" rx="4" fill="white"/></mask>
   <g mask="url(#barra)">
-    <rect x="25.00" y="60" width="128.16" height="8" fill="#e34c26"/>
-    <rect x="153.16" y="60" width="105.88" height="8" fill="#3178c6"/>
-    <rect x="259.04" y="60" width="61.38" height="8" fill="#f1e05a"/>
-    <rect x="320.41" y="60" width="36.63" height="8" fill="#3572A5"/>
-    <rect x="357.04" y="60" width="11.52" height="8" fill="#663399"/>
+    <rect x="25.00" y="60" width="127.51" height="8" fill="#e34c26"/>
+    <rect x="152.51" y="60" width="105.86" height="8" fill="#3178c6"/>
+    <rect x="258.37" y="60" width="61.82" height="8" fill="#f1e05a"/>
+    <rect x="320.19" y="60" width="36.68" height="8" fill="#3572A5"/>
+    <rect x="356.88" y="60" width="11.69" height="8" fill="#663399"/>
     <rect x="368.56" y="60" width="1.44" height="8" fill="#dea584"/>
   </g>
   <circle cx="31.0" cy="100" r="5" fill="#e34c26"/>
   <text x="44.0" y="105" class="texto">HTML</text>
-  <text x="188.5" y="105" text-anchor="end" class="menor">37,1%</text>
+  <text x="188.5" y="105" text-anchor="end" class="menor">37,0%</text>
   <circle cx="203.5" cy="100" r="5" fill="#3178c6"/>
   <text x="216.5" y="105" class="texto">TypeScript</text>
   <text x="361.0" y="105" text-anchor="end" class="menor">30,7%</text>
   <circle cx="31.0" cy="130" r="5" fill="#f1e05a"/>
   <text x="44.0" y="135" class="texto">JavaScript</text>
-  <text x="188.5" y="135" text-anchor="end" class="menor">17,8%</text>
+  <text x="188.5" y="135" text-anchor="end" class="menor">17,9%</text>
   <circle cx="203.5" cy="130" r="5" fill="#3572A5"/>
   <text x="216.5" y="135" class="texto">Python</text>
   <text x="361.0" y="135" text-anchor="end" class="menor">10,6%</text>
   <circle cx="31.0" cy="160" r="5" fill="#663399"/>
   <text x="44.0" y="165" class="texto">CSS</text>
-  <text x="188.5" y="165" text-anchor="end" class="menor">3,3%</text>
+  <text x="188.5" y="165" text-anchor="end" class="menor">3,4%</text>
   <circle cx="203.5" cy="160" r="5" fill="#dea584"/>
   <text x="216.5" y="165" class="texto">Rust</text>
   <text x="361.0" y="165" text-anchor="end" class="menor">0,4%</text>
