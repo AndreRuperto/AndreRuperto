@@ -11,7 +11,7 @@
 
 ### About me
 
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/numeros-mobile-en.svg" /><img src="./assets/perfil/numeros-en.svg" width="100%" alt="In numbers: 9.38 GPA out of 10 in the Computer Science bachelor's degree (UDF), with academic honors; since 2024 in data and development: internship at MGI, Resende Mori Hutchison and freelance work; ~50 Airflow DAGs moving a legacy MySQL database to PostgreSQL in the cloud; 30+ modules in an internal full-stack system (React, Node.js, PostgreSQL)." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/numeros-mobile-en.svg" /><img src="./assets/perfil/numeros-en.svg" width="100%" alt="In numbers: 9.38 GPA out of 10 in the Computer Science bachelor's degree (UDF), with academic honors; since 2024 in data and development: internship at MGI, Resende Mori Hutchison and freelance work; 36 Airflow DAGs (April 2026) moving the firm's legacy MySQL database to PostgreSQL; 30+ modules in an internal full-stack system (React, Node.js, PostgreSQL)." /></picture>
 
 - **Bachelor's degree in Computer Science** from **Centro Universitário UDF**, Brazil (2022–2025) — academic honors and a top grade on a final thesis in Data Science and Machine Learning
 - **Open to roles** in data (analysis and engineering) and in building data-driven systems

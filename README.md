@@ -11,7 +11,7 @@
 
 ### Sobre mim
 
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/numeros-mobile.svg" /><img src="./assets/perfil/numeros.svg" width="100%" alt="Em números: 9,38 CR no bacharelado em Ciência da Computação (UDF), com láurea acadêmica; desde 2024 em dados e desenvolvimento: estágio no MGI, Resende Mori Hutchison e freelas; ~50 DAGs no Airflow levando o MySQL legado para o PostgreSQL na nuvem; 30+ módulos em um sistema fullstack interno (React, Node.js, PostgreSQL)." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/numeros-mobile.svg" /><img src="./assets/perfil/numeros.svg" width="100%" alt="Em números: 9,38 CR no bacharelado em Ciência da Computação (UDF), com láurea acadêmica; desde 2024 em dados e desenvolvimento: estágio no MGI, Resende Mori Hutchison e freelas; 36 DAGs no Airflow (abril de 2026) levando o MySQL legado do escritório ao PostgreSQL; 30+ módulos em um sistema fullstack interno (React, Node.js, PostgreSQL)." /></picture>
 
 - **Bacharel em Ciência da Computação** pelo **Centro Universitário UDF** (2022–2025) — Láurea Acadêmica e nota 10 no TCC em Ciência de Dados e Machine Learning
 - **Aberto a vagas** de dados (análise e engenharia) e de desenvolvimento de sistemas orientados a dados

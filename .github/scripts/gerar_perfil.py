@@ -49,7 +49,7 @@ TEXTOS = {
         "numeros": [
             ("9,38", "CR no bacharelado em Ciência da Computação (UDF), com láurea acadêmica"),
             ("desde 2024", "em dados e desenvolvimento: estágio no MGI, Resende Mori Hutchison e freelas"),
-            ("~50", "DAGs no Airflow levando o MySQL legado para o PostgreSQL na nuvem"),
+            ("36", "DAGs no Airflow (abril de 2026) levando o MySQL legado do escritório ao PostgreSQL"),
             ("30+", "módulos em um sistema fullstack interno (React, Node.js, PostgreSQL)"),
         ],
         "experiencia_titulo": "Experiência, da mais recente para a mais antiga: ",
@@ -111,7 +111,7 @@ TEXTOS = {
         "numeros": [
             ("9.38", "GPA out of 10 in the Computer Science bachelor's degree (UDF), with academic honors"),
             ("since 2024", "in data and development: internship at MGI, Resende Mori Hutchison and freelance work"),
-            ("~50", "Airflow DAGs moving a legacy MySQL database to PostgreSQL in the cloud"),
+            ("36", "Airflow DAGs (April 2026) moving the firm's legacy MySQL database to PostgreSQL"),
             ("30+", "modules in an internal full-stack system (React, Node.js, PostgreSQL)"),
         ],
         "experiencia_titulo": "Experience, most recent first: ",
