@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">Português</a> · <b>English</b></p>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile-en.svg" /><img src="./assets/perfil/hero-en.svg" width="100%" alt="André Ruperto, data scientist and full-stack developer. Credentialing model for PNCP, Brazil's public procurement portal: requests reviewed manually would drop from 1,494 to 97 (93.5% fewer), at 94.65% accuracy." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile-en.svg" /><img src="./assets/perfil/hero-en.svg" width="100%" alt="André Ruperto, data scientist and full-stack developer. Credentialing model for PNCP, Brazil's public procurement portal: in a test with 1,496 real requests, only 121 would need manual review (92% fewer), with 98% of rejections correct." /></picture>
 
 <p>
   <a href="https://www.andreruperto.dev"><img src="./assets/perfil/contato-portfolio-en.svg" height="40" alt="Portfolio: andreruperto.dev" /></a>
@@ -11,7 +11,7 @@
 
 ### About me
 
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/numeros-mobile-en.svg" /><img src="./assets/perfil/numeros-en.svg" width="100%" alt="In numbers: 9.38 GPA out of 10 in the Computer Science bachelor's degree (UDF), with academic honors; ~3 years in data and development: MGI, Resende Mori Hutchison and freelance work; 120 h/month of manual work saved with data pipelines; 30+ modules in an internal full-stack system (React, Node.js, PostgreSQL)." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/numeros-mobile-en.svg" /><img src="./assets/perfil/numeros-en.svg" width="100%" alt="In numbers: 9.38 GPA out of 10 in the Computer Science bachelor's degree (UDF), with academic honors; since 2024 in data and development: internship at MGI, Resende Mori Hutchison and freelance work; ~50 Airflow DAGs moving a legacy MySQL database to PostgreSQL in the cloud; 30+ modules in an internal full-stack system (React, Node.js, PostgreSQL)." /></picture>
 
 - **Bachelor's degree in Computer Science** from **Centro Universitário UDF**, Brazil (2022–2025) — academic honors and a top grade on a final thesis in Data Science and Machine Learning
 - **Open to roles** in data (analysis and engineering) and in building data-driven systems
@@ -21,7 +21,7 @@
 
 ### Experience
 
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/experiencia-mobile-en.svg" /><img src="./assets/perfil/experiencia-en.svg" width="100%" alt="Experience, most recent first: Junior Full-Stack Developer, Resende Mori Hutchison, Aug 2025 – Oct 2026; Freelance Web Developer, Self-employed, Feb 2026 – May 2026; Junior Data Analyst, Resende Mori Hutchison, May 2025 – Aug 2025; Intern, Data Team, MGI, Jan 2024 – May 2025." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/experiencia-mobile-en.svg" /><img src="./assets/perfil/experiencia-en.svg" width="100%" alt="Experience, most recent first: Junior Full-Stack Developer, Resende Mori Hutchison, Jun 2025 – Oct 2026; Freelance Web Developer, Self-employed, Feb 2026 – May 2026; Junior Data Analyst, Resende Mori Hutchison, May 2025 – Jun 2025; Intern, Data Team, MGI, Jan 2024 – May 2025." /></picture>
 
 - **Junior Full-Stack Developer** · Resende Mori Hutchison — internal system with more than 30 modules (React 18 + TypeScript, Node.js + Express, PostgreSQL, Airflow)
 - **Freelance Web Developer** · Self-employed — custom websites and systems, from planning to deployment
@@ -116,7 +116,7 @@ Interactive map showing how the world's borders changed since 3000 BC and who ru
 
 <p>
 <a href="https://genetica-na-gestacao.up.railway.app/"><picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-genetica-mobile-en.svg" /><img src="./assets/perfil/projeto-genetica-en.svg" width="100%" alt="Genética da Gravidez Explicada: Educational site about genetics in pregnancy, with a risk calculator, guides to chromosomal conditions and a source for every number. Site" /></picture></a>
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-pncp-mobile-en.svg" /><img src="./assets/perfil/projeto-pncp-en.svg" width="100%" alt="Credentialing model — PNCP: ML model built during my internship at MGI (Random Forest, XGBoost) that would cut manually reviewed requests on Brazil's public procurement portal from 1,494 to 97, at 94.65% accuracy. Internship · MGI" /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-pncp-mobile-en.svg" /><img src="./assets/perfil/projeto-pncp-en.svg" width="100%" alt="Credentialing model — PNCP: ML model built during my internship at MGI (Random Forest, XGBoost) for credentialing requests on Brazil's public procurement portal: in a test with 1,496 real requests, only 121 would need manual review (92% fewer). Internship · MGI" /></picture>
 <a href="https://www.youtube.com/watch?v=234EGymqotI"><picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-alice-mobile-en.svg" /><img src="./assets/perfil/projeto-alice-en.svg" width="100%" alt="Alice × ComprasGov integration: Airflow and Databricks pipelines between ComprasGov and Alice, the audit bot of Brazil's Comptroller General (CGU). Webinar" /></picture></a>
 <a href="https://github.com/AndreRuperto/svg-pacman-contributions"><picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-pacman-mobile-en.svg" /><img src="./assets/perfil/projeto-pacman-en.svg" width="100%" alt="Pac-Man Contributions: Turns the GitHub contribution graph into a Pac-Man game through GitHub Actions. Code" /></picture></a>
 <a href="https://github.com/AndreRuperto/whatsapp_gastos_ai"><picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-whatsapp-mobile-en.svg" /><img src="./assets/perfil/projeto-whatsapp-en.svg" width="100%" alt="Expense tracking over WhatsApp: Expense bot with automatic categorization, installments and due-date alerts. Code" /></picture></a>

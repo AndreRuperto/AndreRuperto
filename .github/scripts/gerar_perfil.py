@@ -42,33 +42,33 @@ TEXTOS = {
     "pt": {
         "frase": "Cientista de dados e desenvolvedor fullstack. Tiro trabalho manual do caminho.",
         "titulo_hero": "André Ruperto, cientista de dados e desenvolvedor fullstack. Modelo de credenciamento do PNCP: "
-                       "pedidos analisados manualmente cairiam de 1.494 para 97 (93,5% a menos), com acurácia de 94,65%.",
-        "grafico": ("MODELO DE CREDENCIAMENTO · PNCP", "Pedidos analisados manualmente", "Hoje", "1.494",
-                    "Com o modelo (estimado)", "93,5% a menos · acurácia de 94,65%"),
+                       "no teste com 1.496 pedidos reais, só 121 iriam para análise manual (92% a menos), com 98% das rejeições certas.",
+        "grafico": ("MODELO DE CREDENCIAMENTO · PNCP", "Pedidos para análise manual", "Sem o modelo", "1.496",
+                    "Com o modelo (teste)", "92% a menos · 98% das rejeições certas"),
         "numeros_titulo": "Em números: ",
         "numeros": [
             ("9,38", "CR no bacharelado em Ciência da Computação (UDF), com láurea acadêmica"),
-            ("~3 anos", "em dados e desenvolvimento: MGI, Resende Mori Hutchison e freelas"),
-            ("120 h/mês", "de trabalho manual economizadas com pipelines de dados"),
+            ("desde 2024", "em dados e desenvolvimento: estágio no MGI, Resende Mori Hutchison e freelas"),
+            ("~50", "DAGs no Airflow levando o MySQL legado para o PostgreSQL na nuvem"),
             ("30+", "módulos em um sistema fullstack interno (React, Node.js, PostgreSQL)"),
         ],
         "experiencia_titulo": "Experiência, da mais recente para a mais antiga: ",
         "experiencia": [
-            ("Desenvolvedor FullStack Júnior", "Resende Mori Hutchison", "ago/2025 – out/2026"),
+            ("Desenvolvedor FullStack Júnior", "Resende Mori Hutchison", "jun/2025 – out/2026"),
             ("Desenvolvedor Web Freelancer", "Autônomo", "fev/2026 – mai/2026"),
-            ("Analista de Dados Júnior", "Resende Mori Hutchison", "mai/2025 – ago/2025"),
+            ("Analista de Dados Júnior", "Resende Mori Hutchison", "mai/2025 – jun/2025"),
             ("Estagiário, Equipe de Dados", "MGI", "jan/2024 – mai/2025"),
         ],
         "consulta": (" cargo, onde, periodo", " experiencia", " periodo "),
         "colunas": ("CARGO", "ONDE", "PERÍODO"),
-        "rodape_consulta": "{n} linhas · quase 3 anos",
+        "rodape_consulta": "{n} linhas · desde jan/2024",
         "contatos": {"portfolio": "Portfólio", "email": "E-mail"},
         "mais": [  # (arquivo, nome, descrição, rótulo do link); o endereço fica em MAIS_LINKS
             ("genetica", "Genética da Gravidez Explicada",
              "Site educativo com calculadora de risco, guias de alterações cromossômicas e fontes em cada número", "Site"),
             ("pncp", "Modelo de Credenciamento — PNCP",
-             "ML feito no estágio no MGI (Random Forest, XGBoost) que reduziria de 1.494 para 97 os pedidos analisados manualmente, "
-             "com acurácia de 94,65%", "Estágio · MGI"),
+             "ML feito no estágio no MGI (Random Forest, XGBoost): no teste com 1.496 pedidos reais, só 121 iriam para "
+             "análise manual (92% a menos)", "Estágio · MGI"),
             ("alice", "Integração Alice × ComprasGov",
              "Pipelines com Airflow e Databricks entre o ComprasGov e o robô de auditoria Alice (CGU)", "Webinar"),
             ("pacman", "Pac-Man Contributions",
@@ -104,34 +104,34 @@ TEXTOS = {
     "en": {
         "frase": "Data scientist and full-stack developer. I turn repetitive work into useful tools.",
         "titulo_hero": "André Ruperto, data scientist and full-stack developer. Credentialing model for PNCP, Brazil's public "
-                       "procurement portal: requests reviewed manually would drop from 1,494 to 97 (93.5% fewer), at 94.65% accuracy.",
-        "grafico": ("CREDENTIALING MODEL · PNCP", "Requests reviewed manually", "Today", "1,494",
-                    "With the model (estimated)", "93.5% fewer · 94.65% accuracy"),
+                       "procurement portal: in a test with 1,496 real requests, only 121 would need manual review (92% fewer), with 98% of rejections correct.",
+        "grafico": ("CREDENTIALING MODEL · PNCP", "Requests for manual review", "Without the model", "1,496",
+                    "With the model (test)", "92% fewer · 98% of rejections correct"),
         "numeros_titulo": "In numbers: ",
         "numeros": [
             ("9.38", "GPA out of 10 in the Computer Science bachelor's degree (UDF), with academic honors"),
-            ("~3 years", "in data and development: MGI, Resende Mori Hutchison and freelance work"),
-            ("120 h/month", "of manual work saved with data pipelines"),
+            ("since 2024", "in data and development: internship at MGI, Resende Mori Hutchison and freelance work"),
+            ("~50", "Airflow DAGs moving a legacy MySQL database to PostgreSQL in the cloud"),
             ("30+", "modules in an internal full-stack system (React, Node.js, PostgreSQL)"),
         ],
         "experiencia_titulo": "Experience, most recent first: ",
         "experiencia": [
-            ("Junior Full-Stack Developer", "Resende Mori Hutchison", "Aug 2025 – Oct 2026"),
+            ("Junior Full-Stack Developer", "Resende Mori Hutchison", "Jun 2025 – Oct 2026"),
             ("Freelance Web Developer", "Self-employed", "Feb 2026 – May 2026"),
-            ("Junior Data Analyst", "Resende Mori Hutchison", "May 2025 – Aug 2025"),
+            ("Junior Data Analyst", "Resende Mori Hutchison", "May 2025 – Jun 2025"),
             ("Intern, Data Team", "MGI", "Jan 2024 – May 2025"),
         ],
         "consulta": (" role, company, period", " experience", " period "),
         "colunas": ("ROLE", "COMPANY", "PERIOD"),
-        "rodape_consulta": "{n} rows · almost 3 years",
+        "rodape_consulta": "{n} rows · since Jan 2024",
         "contatos": {"portfolio": "Portfolio", "email": "Email"},
         "mais": [
             ("genetica", "Genética da Gravidez Explicada",
              "Educational site about genetics in pregnancy, with a risk calculator, guides to chromosomal conditions "
              "and a source for every number", "Site"),
             ("pncp", "Credentialing model — PNCP",
-             "ML model built during my internship at MGI (Random Forest, XGBoost) that would cut manually reviewed requests on Brazil's public "
-             "procurement portal from 1,494 to 97, at 94.65% accuracy", "Internship · MGI"),
+             "ML model built during my internship at MGI (Random Forest, XGBoost) for credentialing requests on Brazil's public "
+             "procurement portal: in a test with 1,496 real requests, only 121 would need manual review (92% fewer)", "Internship · MGI"),
             ("alice", "Alice × ComprasGov integration",
              "Airflow and Databricks pipelines between ComprasGov and Alice, the audit bot of Brazil's Comptroller "
              "General (CGU)", "Webinar"),
@@ -337,9 +337,9 @@ def _grafico(x: float, y: float, w: float) -> tuple[list[str], float]:
         texto(valor_hoje, direita, y + 110, "mono", 20, 600, PAPEL, "end"),
         caixa(x + m, y + 119, dentro, 14, 3, APOIO, None),
         texto(com_modelo, x + m, y + 164, "sora", 13, 400, APOIO),
-        texto("97", direita, y + 164, "mono", 20, 600, BRASA, "end"),
+        texto("121", direita, y + 164, "mono", 20, 600, BRASA, "end"),
         caixa(x + m, y + 173, dentro, 14, 3, CARVAO_800, None),
-        caixa(x + m, y + 173, dentro * 97 / 1494, 14, 3, BRASA, None),
+        caixa(x + m, y + 173, dentro * 121 / 1496, 14, 3, BRASA, None),
         texto(rodape, x + m, y + 236, "mono", 12, 400, APOIO),
     ]
     return p, h

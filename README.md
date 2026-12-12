@@ -1,6 +1,6 @@
 <p align="right"><b>Português</b> · <a href="README.en.md">English</a></p>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile.svg" /><img src="./assets/perfil/hero.svg" width="100%" alt="André Ruperto, cientista de dados e desenvolvedor fullstack. Modelo de credenciamento do PNCP: pedidos analisados manualmente cairiam de 1.494 para 97 (93,5% a menos), com acurácia de 94,65%." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile.svg" /><img src="./assets/perfil/hero.svg" width="100%" alt="André Ruperto, cientista de dados e desenvolvedor fullstack. Modelo de credenciamento do PNCP: no teste com 1.496 pedidos reais, só 121 iriam para análise manual (92% a menos), com 98% das rejeições certas." /></picture>
 
 <p>
   <a href="https://www.andreruperto.dev"><img src="./assets/perfil/contato-portfolio.svg" height="40" alt="Portfólio: andreruperto.dev" /></a>
@@ -11,7 +11,7 @@
 
 ### Sobre mim
 
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/numeros-mobile.svg" /><img src="./assets/perfil/numeros.svg" width="100%" alt="Em números: 9,38 CR no bacharelado em Ciência da Computação (UDF), com láurea acadêmica; ~3 anos em dados e desenvolvimento: MGI, Resende Mori Hutchison e freelas; 120 h/mês de trabalho manual economizadas com pipelines de dados; 30+ módulos em um sistema fullstack interno (React, Node.js, PostgreSQL)." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/numeros-mobile.svg" /><img src="./assets/perfil/numeros.svg" width="100%" alt="Em números: 9,38 CR no bacharelado em Ciência da Computação (UDF), com láurea acadêmica; desde 2024 em dados e desenvolvimento: estágio no MGI, Resende Mori Hutchison e freelas; ~50 DAGs no Airflow levando o MySQL legado para o PostgreSQL na nuvem; 30+ módulos em um sistema fullstack interno (React, Node.js, PostgreSQL)." /></picture>
 
 - **Bacharel em Ciência da Computação** pelo **Centro Universitário UDF** (2022–2025) — Láurea Acadêmica e nota 10 no TCC em Ciência de Dados e Machine Learning
 - **Aberto a vagas** de dados (análise e engenharia) e de desenvolvimento de sistemas orientados a dados
@@ -21,7 +21,7 @@
 
 ### Experiência
 
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/experiencia-mobile.svg" /><img src="./assets/perfil/experiencia.svg" width="100%" alt="Experiência, da mais recente para a mais antiga: Desenvolvedor FullStack Júnior, Resende Mori Hutchison, ago/2025 – out/2026; Desenvolvedor Web Freelancer, Autônomo, fev/2026 – mai/2026; Analista de Dados Júnior, Resende Mori Hutchison, mai/2025 – ago/2025; Estagiário, Equipe de Dados, MGI, jan/2024 – mai/2025." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/experiencia-mobile.svg" /><img src="./assets/perfil/experiencia.svg" width="100%" alt="Experiência, da mais recente para a mais antiga: Desenvolvedor FullStack Júnior, Resende Mori Hutchison, jun/2025 – out/2026; Desenvolvedor Web Freelancer, Autônomo, fev/2026 – mai/2026; Analista de Dados Júnior, Resende Mori Hutchison, mai/2025 – jun/2025; Estagiário, Equipe de Dados, MGI, jan/2024 – mai/2025." /></picture>
 
 - **Desenvolvedor FullStack Júnior** · Resende Mori Hutchison — sistema interno com mais de 30 módulos (React 18 + TypeScript, Node.js + Express, PostgreSQL, Airflow)
 - **Desenvolvedor Web Freelancer** · Autônomo — sites e sistemas sob medida, do planejamento ao deploy
@@ -114,7 +114,7 @@ Mapa interativo que mostra como as fronteiras do mundo mudaram desde 3000 a.C. e
 
 <p>
 <a href="https://genetica-na-gestacao.up.railway.app/"><picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-genetica-mobile.svg" /><img src="./assets/perfil/projeto-genetica.svg" width="100%" alt="Genética da Gravidez Explicada: Site educativo com calculadora de risco, guias de alterações cromossômicas e fontes em cada número. Site" /></picture></a>
-<picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-pncp-mobile.svg" /><img src="./assets/perfil/projeto-pncp.svg" width="100%" alt="Modelo de Credenciamento — PNCP: ML feito no estágio no MGI (Random Forest, XGBoost) que reduziria de 1.494 para 97 os pedidos analisados manualmente, com acurácia de 94,65%. Estágio · MGI" /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-pncp-mobile.svg" /><img src="./assets/perfil/projeto-pncp.svg" width="100%" alt="Modelo de Credenciamento — PNCP: ML feito no estágio no MGI (Random Forest, XGBoost): no teste com 1.496 pedidos reais, só 121 iriam para análise manual (92% a menos). Estágio · MGI" /></picture>
 <a href="https://www.youtube.com/watch?v=234EGymqotI"><picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-alice-mobile.svg" /><img src="./assets/perfil/projeto-alice.svg" width="100%" alt="Integração Alice × ComprasGov: Pipelines com Airflow e Databricks entre o ComprasGov e o robô de auditoria Alice (CGU). Webinar" /></picture></a>
 <a href="https://github.com/AndreRuperto/svg-pacman-contributions"><picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-pacman-mobile.svg" /><img src="./assets/perfil/projeto-pacman.svg" width="100%" alt="Pac-Man Contributions: Transforma o gráfico de contribuições do GitHub em um jogo de Pac-Man via GitHub Actions. Código" /></picture></a>
 <a href="https://github.com/AndreRuperto/whatsapp_gastos_ai"><picture><source media="(max-width: 600px)" srcset="./assets/perfil/projeto-whatsapp-mobile.svg" /><img src="./assets/perfil/projeto-whatsapp.svg" width="100%" alt="Controle Financeiro via WhatsApp: Bot de despesas com categorização automática, parcelas e alertas de vencimento. Código" /></picture></a>
