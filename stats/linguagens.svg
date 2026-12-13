@@ -11,22 +11,22 @@
   <text x="25" y="35" class="titulo">Linguagens mais usadas</text>
   <mask id="barra"><rect x="25" y="60" width="345" height="8" rx="4" fill="white"/></mask>
   <g mask="url(#barra)">
-    <rect x="25.00" y="60" width="140.23" height="8" fill="#e34c26"/>
-    <rect x="165.23" y="60" width="92.95" height="8" fill="#3178c6"/>
-    <rect x="258.18" y="60" width="57.86" height="8" fill="#f1e05a"/>
-    <rect x="316.04" y="60" width="42.16" height="8" fill="#3572A5"/>
-    <rect x="358.21" y="60" width="10.47" height="8" fill="#663399"/>
+    <rect x="25.00" y="60" width="140.70" height="8" fill="#e34c26"/>
+    <rect x="165.70" y="60" width="92.65" height="8" fill="#3178c6"/>
+    <rect x="258.34" y="60" width="57.68" height="8" fill="#f1e05a"/>
+    <rect x="316.02" y="60" width="42.22" height="8" fill="#3572A5"/>
+    <rect x="358.24" y="60" width="10.44" height="8" fill="#663399"/>
     <rect x="368.68" y="60" width="1.32" height="8" fill="#dea584"/>
   </g>
   <circle cx="31.0" cy="100" r="5" fill="#e34c26"/>
   <text x="44.0" y="105" class="texto">HTML</text>
-  <text x="188.5" y="105" text-anchor="end" class="menor">40,6%</text>
+  <text x="188.5" y="105" text-anchor="end" class="menor">40,8%</text>
   <circle cx="203.5" cy="100" r="5" fill="#3178c6"/>
   <text x="216.5" y="105" class="texto">TypeScript</text>
   <text x="361.0" y="105" text-anchor="end" class="menor">26,9%</text>
   <circle cx="31.0" cy="130" r="5" fill="#f1e05a"/>
   <text x="44.0" y="135" class="texto">JavaScript</text>
-  <text x="188.5" y="135" text-anchor="end" class="menor">16,8%</text>
+  <text x="188.5" y="135" text-anchor="end" class="menor">16,7%</text>
   <circle cx="203.5" cy="130" r="5" fill="#3572A5"/>
   <text x="216.5" y="135" class="texto">Python</text>
   <text x="361.0" y="135" text-anchor="end" class="menor">12,2%</text>
