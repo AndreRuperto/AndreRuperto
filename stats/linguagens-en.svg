@@ -11,11 +11,11 @@
   <text x="25" y="35" class="titulo">Most used languages</text>
   <mask id="barra"><rect x="25" y="60" width="345" height="8" rx="4" fill="white"/></mask>
   <g mask="url(#barra)">
-    <rect x="25.00" y="60" width="134.60" height="8" fill="#e34c26"/>
-    <rect x="159.60" y="60" width="95.56" height="8" fill="#3178c6"/>
-    <rect x="255.16" y="60" width="59.42" height="8" fill="#f1e05a"/>
-    <rect x="314.58" y="60" width="43.30" height="8" fill="#3572A5"/>
-    <rect x="357.88" y="60" width="10.77" height="8" fill="#663399"/>
+    <rect x="25.00" y="60" width="134.58" height="8" fill="#e34c26"/>
+    <rect x="159.58" y="60" width="95.54" height="8" fill="#3178c6"/>
+    <rect x="255.12" y="60" width="59.48" height="8" fill="#f1e05a"/>
+    <rect x="314.59" y="60" width="43.29" height="8" fill="#3572A5"/>
+    <rect x="357.88" y="60" width="10.76" height="8" fill="#663399"/>
     <rect x="368.64" y="60" width="1.36" height="8" fill="#dea584"/>
   </g>
   <circle cx="31.0" cy="100" r="5" fill="#e34c26"/>
