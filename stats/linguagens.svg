@@ -11,29 +11,29 @@
   <text x="25" y="35" class="titulo">Linguagens mais usadas</text>
   <mask id="barra"><rect x="25" y="60" width="345" height="8" rx="4" fill="white"/></mask>
   <g mask="url(#barra)">
-    <rect x="25.00" y="60" width="140.38" height="8" fill="#e34c26"/>
-    <rect x="165.38" y="60" width="85.86" height="8" fill="#3178c6"/>
-    <rect x="251.24" y="60" width="54.35" height="8" fill="#3572A5"/>
-    <rect x="305.59" y="60" width="53.54" height="8" fill="#f1e05a"/>
-    <rect x="359.12" y="60" width="9.67" height="8" fill="#663399"/>
-    <rect x="368.79" y="60" width="1.21" height="8" fill="#dea584"/>
+    <rect x="25.00" y="60" width="139.45" height="8" fill="#e34c26"/>
+    <rect x="164.45" y="60" width="84.73" height="8" fill="#3178c6"/>
+    <rect x="249.18" y="60" width="57.01" height="8" fill="#3572A5"/>
+    <rect x="306.18" y="60" width="53.08" height="8" fill="#f1e05a"/>
+    <rect x="359.27" y="60" width="9.54" height="8" fill="#663399"/>
+    <rect x="368.81" y="60" width="1.19" height="8" fill="#dea584"/>
   </g>
   <circle cx="31.0" cy="100" r="5" fill="#e34c26"/>
   <text x="44.0" y="105" class="texto">HTML</text>
-  <text x="188.5" y="105" text-anchor="end" class="menor">40,7%</text>
+  <text x="188.5" y="105" text-anchor="end" class="menor">40,4%</text>
   <circle cx="203.5" cy="100" r="5" fill="#3178c6"/>
   <text x="216.5" y="105" class="texto">TypeScript</text>
-  <text x="361.0" y="105" text-anchor="end" class="menor">24,9%</text>
+  <text x="361.0" y="105" text-anchor="end" class="menor">24,6%</text>
   <circle cx="31.0" cy="130" r="5" fill="#3572A5"/>
   <text x="44.0" y="135" class="texto">Python</text>
-  <text x="188.5" y="135" text-anchor="end" class="menor">15,8%</text>
+  <text x="188.5" y="135" text-anchor="end" class="menor">16,5%</text>
   <circle cx="203.5" cy="130" r="5" fill="#f1e05a"/>
   <text x="216.5" y="135" class="texto">JavaScript</text>
-  <text x="361.0" y="135" text-anchor="end" class="menor">15,5%</text>
+  <text x="361.0" y="135" text-anchor="end" class="menor">15,4%</text>
   <circle cx="31.0" cy="160" r="5" fill="#663399"/>
   <text x="44.0" y="165" class="texto">CSS</text>
   <text x="188.5" y="165" text-anchor="end" class="menor">2,8%</text>
   <circle cx="203.5" cy="160" r="5" fill="#dea584"/>
   <text x="216.5" y="165" class="texto">Rust</text>
-  <text x="361.0" y="165" text-anchor="end" class="menor">0,4%</text>
+  <text x="361.0" y="165" text-anchor="end" class="menor">0,3%</text>
 </svg>
