@@ -13,8 +13,8 @@
   <g mask="url(#barra)">
     <rect x="25.00" y="60" width="135.78" height="8" fill="#e34c26"/>
     <rect x="160.78" y="60" width="83.34" height="8" fill="#3178c6"/>
-    <rect x="244.12" y="60" width="63.49" height="8" fill="#3572A5"/>
-    <rect x="307.61" y="60" width="51.68" height="8" fill="#f1e05a"/>
+    <rect x="244.12" y="60" width="63.50" height="8" fill="#3572A5"/>
+    <rect x="307.62" y="60" width="51.67" height="8" fill="#f1e05a"/>
     <rect x="359.29" y="60" width="9.56" height="8" fill="#663399"/>
     <rect x="368.85" y="60" width="1.15" height="8" fill="#dea584"/>
   </g>
