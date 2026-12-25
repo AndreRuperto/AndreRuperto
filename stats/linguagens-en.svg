@@ -11,16 +11,16 @@
   <text x="25" y="35" class="titulo">Most used languages</text>
   <mask id="barra"><rect x="25" y="60" width="345" height="8" rx="4" fill="white"/></mask>
   <g mask="url(#barra)">
-    <rect x="25.00" y="60" width="135.51" height="8" fill="#e34c26"/>
-    <rect x="160.51" y="60" width="83.23" height="8" fill="#3178c6"/>
-    <rect x="243.74" y="60" width="64.14" height="8" fill="#3572A5"/>
-    <rect x="307.87" y="60" width="51.39" height="8" fill="#f1e05a"/>
-    <rect x="359.27" y="60" width="9.60" height="8" fill="#663399"/>
+    <rect x="25.00" y="60" width="135.38" height="8" fill="#e34c26"/>
+    <rect x="160.38" y="60" width="83.23" height="8" fill="#3178c6"/>
+    <rect x="243.61" y="60" width="64.30" height="8" fill="#3572A5"/>
+    <rect x="307.91" y="60" width="51.36" height="8" fill="#f1e05a"/>
+    <rect x="359.27" y="60" width="9.59" height="8" fill="#663399"/>
     <rect x="368.86" y="60" width="1.14" height="8" fill="#dea584"/>
   </g>
   <circle cx="31.0" cy="100" r="5" fill="#e34c26"/>
   <text x="44.0" y="105" class="texto">HTML</text>
-  <text x="188.5" y="105" text-anchor="end" class="menor">39.3%</text>
+  <text x="188.5" y="105" text-anchor="end" class="menor">39.2%</text>
   <circle cx="203.5" cy="100" r="5" fill="#3178c6"/>
   <text x="216.5" y="105" class="texto">TypeScript</text>
   <text x="361.0" y="105" text-anchor="end" class="menor">24.1%</text>
