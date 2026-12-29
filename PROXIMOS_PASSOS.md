@@ -1,6 +1,13 @@
 # Próximos passos
 
-**Data:** 21/11/2026 · **Branch:** `main`
+**Data:** 29/12/2026 · **Branch:** `docs/destaques-perfil`
+
+## 29/12/2026: destaques e título
+
+- Título do topo igual ao do site: "Desenvolvedor Full Stack · Python, Node.js e React".
+- Quatro destaques, com uma frase, site e código: Clareza no Voto, Truco, Voa Aí e Turnos. Triagegeist, Good Cities, DataBola, A Carta e Cronomapa viraram cartões em "Mais projetos".
+- Saíram os cartões de `whatsapp_gastos_ai`, `simulador-sistemas-autenticacao`, `Capi3D` e `mercado-eleicoes` (sem site no ar).
+- Os números dos projetos são os do README de cada um. As imagens dos destaques antigos continuam em `assets/projetos/`, porque as capturas originais não estão no repositório.
 
 ## O que foi feito
 
@@ -33,7 +40,7 @@ Acabamento concluído na `main` (PRs 4 e 5):
 
 ## Próximos passos
 
-- [ ] Fixar os repositórios no perfil (manual): trocar `AndreRuperto` e `Capi3D` por `turnos` e `genetica-na-gestacao`
+- [ ] Fixar os repositórios no perfil (manual), nesta ordem: `clareza-no-voto`, `truco`, `voa-ai`, `turnos`, `svg-pacman-contributions`, `genetica-na-gestacao`
 - [x] Encurtar as descrições de `svg-pacman-contributions`, `whatsapp_gastos_ai` e `simulador-sistemas-autenticacao`, e descrever `Capi3D` e `paradigma_orientado_a_eventos` (cinco metadados conferidos em 21/11/2026)
 - [x] Revisar textos e skills do perfil: frase do topo em inglês, descrições PT/EN, C# e React Native (Expo) incluídos; nota editorial adicionada sobre níveis variados de experiência
 - [x] Confirmar e atualizar Blue Mais (site de natação) e Mangueira & Peixoto (advocacia previdenciária) nos cartões PT/EN; Capi3D já corrigido

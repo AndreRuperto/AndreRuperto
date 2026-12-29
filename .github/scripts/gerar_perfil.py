@@ -40,8 +40,9 @@ SITE = "andreruperto.dev"
 
 TEXTOS = {
     "pt": {
-        "frase": "Cientista de dados e desenvolvedor fullstack. Tiro trabalho manual do caminho.",
-        "titulo_hero": "André Ruperto, cientista de dados e desenvolvedor fullstack. Modelo de credenciamento do PNCP: "
+        "titulo": "Desenvolvedor Full Stack · Python, Node.js e React",
+        "frase": "Tiro trabalho manual do caminho.",
+        "titulo_hero": "André Ruperto, Desenvolvedor Full Stack · Python, Node.js e React. Modelo de credenciamento do PNCP: "
                        "no teste com 1.496 pedidos reais, só 121 iriam para análise manual (92% a menos), com 98% das rejeições certas.",
         "grafico": ("MODELO DE CREDENCIAMENTO · PNCP", "Pedidos para análise manual", "Sem o modelo", "1.496",
                     "Com o modelo (teste)", "92% a menos · 98% das rejeições certas"),
@@ -64,36 +65,39 @@ TEXTOS = {
         "rodape_consulta": "{n} linhas · desde jan/2024",
         "contatos": {"portfolio": "Portfólio", "email": "E-mail"},
         "mais": [  # (arquivo, nome, descrição, rótulo do link); o endereço fica em MAIS_LINKS
+            ("triagegeist", "Triagegeist",
+             "IA para triagem em pronto-socorro: classifica o paciente de ESI 1 a 5 e explica cada previsão com SHAP. "
+             "Feito para um desafio do Kaggle", "Site"),
+            ("goodcities", "Good Cities",
+             "Compara qualidade de vida e custo em cidades das Américas, para mostrar onde se vive melhor pagando menos", "Site"),
+            ("databola", "DataBola",
+             "Dados do Brasileirão Série A, com coleta automática, painel por time, mapa de campo e modo ao vivo", "Site"),
+            ("carta", "A Carta",
+             "Os 100 melhores restaurantes do mundo em 2026, segundo o The 50 Best, com mapa, ranking e uma página por "
+             "restaurante", "Site"),
+            ("cronomapa", "Cronomapa",
+             "Mapa interativo das fronteiras do mundo desde 3000 a.C., com quem governava cada território", "Site"),
             ("genetica", "Genética da Gravidez Explicada",
              "Site educativo com calculadora de risco, guias de alterações cromossômicas e fontes em cada número", "Site"),
-            ("pncp", "Modelo de Credenciamento — PNCP",
+            ("pncp", "Modelo de Credenciamento do PNCP",
              "ML feito no estágio no MGI (Random Forest, XGBoost): no teste com 1.496 pedidos reais, só 121 iriam para "
              "análise manual (92% a menos)", "Estágio · MGI"),
             ("alice", "Integração Alice × ComprasGov",
              "Pipelines com Airflow e Databricks entre o ComprasGov e o robô de auditoria Alice (CGU)", "Webinar"),
             ("pacman", "Pac-Man Contributions",
              "Transforma o gráfico de contribuições do GitHub em um jogo de Pac-Man via GitHub Actions", "Código"),
-            ("whatsapp", "Controle Financeiro via WhatsApp",
-             "Bot de despesas com categorização automática, parcelas e alertas de vencimento", "Código"),
             ("cobraol", "Cobra o L",
              "Acompanha, com fontes públicas, o cumprimento das promessas do mandato 2023–2026 do presidente Lula, "
              "com um de cinco status para cada promessa", "Site"),
             ("2turno", "2 Turno",
              "Quiz do 2º turno de 2026: responda sobre doze temas e veja de qual candidato você está mais próximo, "
              "com fonte para cada posição", "Site"),
-            ("mercado", "Mercado & Eleições",
-             "Compara quanto os preços subiram nos governos Bolsonaro e Lula, produto a produto, com o IPCA do IBGE "
-             "atualizado todo dia", "Código"),
-            ("capi3d", "Capi3D", "Jogo 3D em Three.js: uma capivara desvia de árvores e obstáculos. Feito em grupo na faculdade", "Código"),
             ("mangueira", "Mangueira & Peixoto Advocacia",
              "Site institucional de advocacia previdenciária, com serviços e canais de contato", "Site"),
             ("bluemais", "Blue Mais", "Site da academia Blue+, com turmas, horários, professores e galeria", "Site"),
             ("apicompras", "Documentação da API do Compras.gov.br",
              "Documentação oficial da API de dados abertos do Compras.gov.br, com endpoints, parâmetros e exemplos, "
              "feita no estágio no MGI", "Documentação"),
-            ("simulador", "Simulador de Sistemas de Autenticação",
-             "Simulador educacional que modela login, cadastro e 2FA com autômatos finitos; projeto acadêmico de "
-             "Linguagens Formais e Autômatos", "Site"),
             ("leisrag", "leis-rag",
              "Pesquisa jurídica com RAG sobre uma base de legislação brasileira, com respostas fundamentadas nas "
              "fontes", "Código"),
@@ -102,8 +106,9 @@ TEXTOS = {
         "skills": {},
     },
     "en": {
-        "frase": "Data scientist and full-stack developer. I turn repetitive work into useful tools.",
-        "titulo_hero": "André Ruperto, data scientist and full-stack developer. Credentialing model for PNCP, Brazil's public "
+        "titulo": "Full-Stack Developer · Python, Node.js and React",
+        "frase": "I turn repetitive work into useful tools.",
+        "titulo_hero": "André Ruperto, Full-Stack Developer · Python, Node.js and React. Credentialing model for PNCP, Brazil's public "
                        "procurement portal: in a test with 1,496 real requests, only 121 would need manual review (92% fewer), with 98% of rejections correct.",
         "grafico": ("CREDENTIALING MODEL · PNCP", "Requests for manual review", "Without the model", "1,496",
                     "With the model (test)", "92% fewer · 98% of rejections correct"),
@@ -126,10 +131,23 @@ TEXTOS = {
         "rodape_consulta": "{n} rows · since Jan 2024",
         "contatos": {"portfolio": "Portfolio", "email": "Email"},
         "mais": [
+            ("triagegeist", "Triagegeist",
+             "AI for emergency-room triage: classifies patients from ESI 1 to 5 and explains each prediction with SHAP. "
+             "Built for a Kaggle challenge", "Site"),
+            ("goodcities", "Good Cities",
+             "Compares quality of life and cost across cities in the Americas, to show where you live better for less", "Site"),
+            ("databola", "DataBola",
+             "Data from Brazil's top football league, with automated collection, a dashboard per team, a pitch map and a "
+             "live mode", "Site"),
+            ("carta", "A Carta",
+             "The world's 100 best restaurants in 2026, according to The 50 Best, with a map, a ranking and a page for "
+             "each restaurant", "Site"),
+            ("cronomapa", "Cronomapa",
+             "Interactive map of the world's borders since 3000 BC, with who ruled each territory", "Site"),
             ("genetica", "Genética da Gravidez Explicada",
              "Educational site about genetics in pregnancy, with a risk calculator, guides to chromosomal conditions "
              "and a source for every number", "Site"),
-            ("pncp", "Credentialing model — PNCP",
+            ("pncp", "PNCP credentialing model",
              "ML model built during my internship at MGI (Random Forest, XGBoost) for credentialing requests on Brazil's public "
              "procurement portal: in a test with 1,496 real requests, only 121 would need manual review (92% fewer)", "Internship · MGI"),
             ("alice", "Alice × ComprasGov integration",
@@ -137,26 +155,17 @@ TEXTOS = {
              "General (CGU)", "Webinar"),
             ("pacman", "Pac-Man Contributions",
              "Turns the GitHub contribution graph into a Pac-Man game through GitHub Actions", "Code"),
-            ("whatsapp", "Expense tracking over WhatsApp",
-             "Expense bot with automatic categorization, installments and due-date alerts", "Code"),
             ("cobraol", "Cobra o L",
              "Tracks, with public sources, how far President Lula's 2023–2026 campaign promises have been kept, "
              "with one of five statuses for each promise", "Site"),
             ("2turno", "2 Turno",
              "Quiz for Brazil's 2026 presidential runoff: answer on twelve topics and see which candidate you are "
              "closer to, with a source for every position", "Site"),
-            ("mercado", "Mercado & Eleições",
-             "Compares how much prices rose under the Bolsonaro and Lula governments, product by product, using "
-             "Brazil's official inflation index, updated daily", "Code"),
-            ("capi3d", "Capi3D", "3D game in Three.js: a capybara dodges trees and obstacles. Built with classmates at university", "Code"),
             ("mangueira", "Mangueira & Peixoto Advocacia", "Website for a social security law firm, with services and contact information", "Site"),
             ("bluemais", "Blue Mais", "Website for the Blue+ swim school, with classes, schedules and instructors", "Site"),
             ("apicompras", "Compras.gov.br API documentation",
              "Official documentation of the open-data API of Brazil's federal procurement system, with endpoints, "
              "parameters and examples, written during my internship at MGI", "Docs"),
-            ("simulador", "Authentication Systems Simulator",
-             "Educational simulator that models login, sign-up and 2FA with finite automata; an academic project "
-             "for a Formal Languages and Automata course", "Site"),
             ("leisrag", "leis-rag",
              "Legal research with RAG over a collection of Brazilian legislation, with answers grounded in the "
              "sources", "Code"),
@@ -174,19 +183,20 @@ TEXTOS = {
 L = TEXTOS["pt"]  # textos do idioma em geração; main() troca a cada idioma
 
 MAIS_LINKS = {  # destino de cada cartão de "Mais projetos"; None = sem link público
+    "triagegeist": "https://triagegeist-kaggle.up.railway.app/",
+    "goodcities": "https://good-cities.up.railway.app/",
+    "databola": "https://databola.up.railway.app/",
+    "carta": "https://melhores-restaurantes.up.railway.app/",
+    "cronomapa": "https://cronomapa.up.railway.app/",
     "genetica": "https://genetica-na-gestacao.up.railway.app/",
     "pncp": None,
     "alice": "https://www.youtube.com/watch?v=234EGymqotI",
     "pacman": "https://github.com/AndreRuperto/svg-pacman-contributions",
-    "whatsapp": "https://github.com/AndreRuperto/whatsapp_gastos_ai",
     "cobraol": "https://cobraol.up.railway.app",
     "2turno": "https://2turno.up.railway.app/",
-    "mercado": "https://github.com/AndreRuperto/mercado-eleicoes",
-    "capi3d": "https://github.com/AndreRuperto/Capi3D",
     "mangueira": "https://mangueiraepeixoto.com.br",
     "bluemais": "https://bluemais.up.railway.app",
     "apicompras": "https://documenter.getpostman.com/view/13166820/2sA3XJjPpR",
-    "simulador": "https://simulador-sistemas-autenticacao.vercel.app",
     "leisrag": "https://github.com/AndreRuperto/leis-rag",
 }
 
@@ -348,9 +358,10 @@ def _grafico(x: float, y: float, w: float) -> tuple[list[str], float]:
 def hero() -> str:
     h = 340
     defs, marca = _marca(44, 142, 92)
-    frase, _ = paragrafo(L["frase"], 46, 184, 430, 26, fonte="sora", tam=18, peso=500)
+    titulo, fim = paragrafo(L["titulo"], 46, 184, 460, 26, fonte="sora", tam=17, peso=600)
+    frase, _ = paragrafo(L["frase"], 46, fim + 30, 430, 22, APOIO, fonte="sora", tam=15, peso=400)
     grafico, _ = _grafico(W - 44 - 380, 40, 380)
-    corpo = [moldura(W, h), texto("ANDRÉ RUPERTO", 46, 52, "mono", 12, 500, APOIO, esp=1.8), marca, frase,
+    corpo = [moldura(W, h), texto("ANDRÉ RUPERTO", 46, 52, "mono", 12, 500, APOIO, esp=1.8), marca, titulo, frase,
              texto(SITE, 46, 297, "mono", 13, 400, APOIO), *grafico]
     return svg(W, h, L["titulo_hero"], corpo, defs)
 
@@ -358,10 +369,11 @@ def hero() -> str:
 def hero_mobile() -> str:
     m = 24
     defs, marca = _marca(m - 2, 122, 84)
-    frase, fim = paragrafo(L["frase"], m, 162, WM - 2 * m, 25, fonte="sora", tam=17, peso=500)
+    titulo, fim = paragrafo(L["titulo"], m, 162, WM - 2 * m, 25, fonte="sora", tam=17, peso=600)
+    frase, fim = paragrafo(L["frase"], m, fim + 28, WM - 2 * m, 21, APOIO, fonte="sora", tam=14, peso=400)
     grafico, alt = _grafico(m, fim + 60, WM - 2 * m)
     h = fim + 60 + alt + m
-    corpo = [moldura(WM, h), texto("ANDRÉ RUPERTO", m, 40, "mono", 12, 500, APOIO, esp=1.8), marca, frase,
+    corpo = [moldura(WM, h), texto("ANDRÉ RUPERTO", m, 40, "mono", 12, 500, APOIO, esp=1.8), marca, titulo, frase,
              texto(SITE, m, fim + 34, "mono", 13, 400, APOIO), *grafico]
     return svg(WM, h, L["titulo_hero"], corpo, defs)
 
